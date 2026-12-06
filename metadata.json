@@ -1,0 +1,6 @@
+{
+  "name": "Roland T-8 Beat Machine",
+  "description": "Digital emulation of the Roland AIRA Compact T-8 Beat Machine featuring iconic TR drums and TB-303 acid bassline synthesizer with real-time parameter tweaking and 16/32-step sequencer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

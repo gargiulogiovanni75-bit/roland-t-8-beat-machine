@@ -1,0 +1,4 @@
+Session Summary:
+- The user requested to install the necessary files to run the `roland-t-8-beat-machine` project locally.
+- Ran `npm install` in `/Users/giovannigargiulo/Desktop/roland-t-8-beat-machine` to install all dependencies.
+- The installation completed successfully. The project is now ready to run locally via `npm run dev`.

@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    font-family: 'Chakra Petch', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    overscroll-behavior: none;
+    overscroll-behavior-y: none;
+    overscroll-behavior-x: none;
+    background-color: #080808;
+    color: #e5e7eb;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Touch-action isolation classes for synth and drum machine controls */
+.touch-control {
+  touch-action: none;
+  -webkit-user-drag: none;
+}
+
+.touch-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-mono-led {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-display {
+  font-family: 'Orbitron', 'Chakra Petch', sans-serif;
+}
+
+/* Authentic Hardware LED and High Density Orange / Amber Effects */
+.led-glow-orange {
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.7), inset 0 0 4px rgba(251, 146, 60, 0.9);
+}
+
+.led-glow-emerald {
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.7), inset 0 0 4px rgba(52, 211, 153, 0.9);
+}
+
+.led-glow-amber {
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.75), inset 0 0 4px rgba(251, 191, 36, 0.9);
+}
+
+.led-glow-red {
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.75), inset 0 0 4px rgba(248, 113, 113, 0.9);
+}
+
+.led-glow-cyan {
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.75), inset 0 0 4px rgba(103, 232, 249, 0.9);
+}
+
+.led-glow-orange-step {
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.6), inset 0 0 6px rgba(253, 186, 116, 0.8);
+}
+
+.led-glow-white-step {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.5), inset 0 0 6px rgba(255, 255, 255, 0.9);
+}
+
+.chassis-texture {
+  background-color: #0F0F0F;
+  background-image: radial-gradient(circle at 50% 0%, #1c1c1c 0%, #0d0d0d 100%);
+}
+
+.knob-metal {
+  background: conic-gradient(
+    from 180deg at 50% 50%,
+    #141414 0deg,
+    #2a2a2a 60deg,
+    #111111 120deg,
+    #333333 180deg,
+    #141414 240deg,
+    #2a2a2a 300deg,
+    #141414 360deg
+  );
+  box-shadow: 0 3px 6px rgba(0,0,0,0.8), inset 0 1px 1px rgba(255,255,255,0.15), inset 0 -1px 2px rgba(0,0,0,0.9);
+}
+
+.oled-screen {
+  background: #080808;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.98), 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Custom scrollbar for high density layout */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c;
+}
